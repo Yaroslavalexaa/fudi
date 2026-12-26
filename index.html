@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fudi — Find Your Favorite Recipes by Cuisine</title>
+  <meta name="description" content="Fudi helps you find favorite recipes: browse Italian, Indian, French, Sushi and other cuisines, share your own dishes and get rewarded.">
+  <meta name="theme-color" content="#584857">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fudi — Find Your Favorite Recipes">
+  <meta property="og:description" content="Browse recipes by cuisine, share your own and get rewarded.">
+  <meta property="og:image" content="img/og.jpg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/lato-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/lato-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "WebSite", "name": "Fudi", "description": "Find your favorite recipes by cuisine."}
+  </script>
+</head>
+<body id="top">
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#top"><img class="logo__image" src="img/logo.webp" width="68" height="57" alt="Fudi home"></a>
+      <div class="header__actions">
+        <a class="header__link" href="#app">Log in</a>
+        <a class="header__link" href="#app">Sign up</a>
+        <details class="menu">
+          <summary class="menu__button" aria-label="Menu"><span class="menu__icon"></span></summary>
+          <nav class="menu__panel" aria-label="Main">
+            <a class="menu__link" href="#features">Features</a>
+            <a class="menu__link" href="#app">The app</a>
+            <a class="menu__link" href="#cuisines">Cuisines</a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <picture>
+        <source media="(max-width: 600px)" srcset="img/hero-mobile.webp 660w" sizes="100vw" width="660" height="880">
+        <img class="hero__image" src="img/hero-1600.webp" srcset="img/hero-1024.webp 1024w, img/hero-1600.webp 1600w" sizes="100vw" width="1600" height="880" fetchpriority="high" alt="Tomatoes, pasta, olives and spices on a kitchen table">
+      </picture>
+      <div class="hero__content">
+        <h1 class="hero__title"><span class="hero__subtitle">Find your Favorite</span> <span class="hero__word">Recipes</span></h1>
+        <a class="button" href="#cuisines">Get started</a>
+        <p class="hero__note">Or send us your own recipes and <a class="hero__link" href="#rewarded">get rewarded</a>!</p>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <h2 class="visually-hidden">Why cook with Fudi</h2>
+      <ul class="container features__list">
+        <li class="feature">
+          <img class="feature__icon" src="img/icon-inspired.webp" width="107" height="107" alt="">
+          <h3 class="feature__title section-title">Get inspired</h3>
+          <p class="feature__text">Lorem ipsum dolor sit amet, consectetur adipisc Pellentesque vel enim a elit viverra elementuma. Aliquam erat volutpat.</p>
+        </li>
+        <li class="feature" id="rewarded">
+          <img class="feature__icon" src="img/icon-rewarded.webp" width="107" height="107" alt="">
+          <h3 class="feature__title section-title">Get rewarded</h3>
+          <p class="feature__text">Lorem ipsum dolor sit amet, consectetur adipisc Pellentesque vel enim a elit viverra elementuma. Aliquam erat volutpat.</p>
+        </li>
+        <li class="feature">
+          <img class="feature__icon" src="img/icon-social.webp" width="107" height="107" alt="">
+          <h3 class="feature__title section-title">Get social</h3>
+          <p class="feature__text">Lorem ipsum dolor sit amet, consectetur adipisc Pellentesque vel enim a elit viverra elementuma. Aliquam erat volutpat.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="app" id="app">
+      <div class="container app__inner">
+        <picture class="app__picture">
+          <img class="app__phone" src="img/phone-540.webp" srcset="img/phone-360.webp 360w, img/phone-540.webp 540w" sizes="(max-width: 600px) 90vw, 540px" width="540" height="779" loading="lazy" alt="Fudi mobile app start screen on a smartphone">
+        </picture>
+        <div class="app__info">
+          <h2 class="section-title app__title">Introducing the Fudi app</h2>
+          <p class="app__text">Morbi eget posuere dolor. Pellentesque cursus aliquet aliquet. Aeneanet felis sit amet diam mollis ullamcorper. Nullam consequat sem a ante vestibulum tristique. Suspendisse tristique lacus ac mattis porta.</p>
+          <p class="app__text">Vivamus ligula quam, vehicula non lacinia sed, faucibus sit amet libero. In libero dui, eleifend eu nisi id, egestas fringilla odio. In varius quam a massa hendrerit ullamcorper a eu justo. Suspendisse porta mattis convallis. Aenean tempus ligula ac odio rhoncus, quis aliquam dolor accumsan.</p>
+          <p class="app__text">Suspendisse aliquet felis consectetur libero congue, sed pulvinar diam malesuada. Duis vehicula a nibh id hendrerit. Donec sit amet ultrices ante, a mattis massa.</p>
+          <div class="app__stores">
+            <a href="https://www.apple.com/app-store/" rel="noopener"><img src="img/appstore.webp" width="112" height="39" loading="lazy" alt="Available on the App Store"></a>
+            <a href="https://play.google.com/store" rel="noopener"><img src="img/googleplay.webp" width="120" height="39" loading="lazy" alt="Android app on Google Play"></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="review">
+      <h2 class="visually-hidden">What our users say</h2>
+      <input class="review__radio review__radio_n_1" type="radio" name="review" id="review-1" aria-label="Review 1" checked>
+      <input class="review__radio review__radio_n_2" type="radio" name="review" id="review-2" aria-label="Review 2">
+      <input class="review__radio review__radio_n_3" type="radio" name="review" id="review-3" aria-label="Review 3">
+      <div class="container review__slides">
+        <figure class="review__slide review__slide_n_1">
+          <img class="review__avatar" src="img/avatar.webp" width="112" height="112" loading="lazy" alt="">
+          <blockquote class="review__quote"><p>“I am so happy because I found this recipe, and it just made my life easier. Thanks so much for sharing!”</p></blockquote>
+          <figcaption class="review__author">- Michael Dawson, San Francisco, CA -</figcaption>
+        </figure>
+        <figure class="review__slide review__slide_n_2">
+          <img class="review__avatar" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMTIiIGhlaWdodD0iMTEyIiB2aWV3Qm94PSIwIDAgMTEyIDExMiI+PGNsaXBQYXRoIGlkPSJjIj48Y2lyY2xlIGN4PSI1NiIgY3k9IjU2IiByPSI1MyIvPjwvY2xpcFBhdGg+PGcgY2xpcC1wYXRoPSJ1cmwoI2MpIj48cmVjdCB3aWR0aD0iMTEyIiBoZWlnaHQ9IjExMiIgZmlsbD0iI2YzZDlkMyIvPjxwYXRoIGQ9Ik0yNyA4OEMyNyA0MCAzMCAxOSA1NiAxOXMyOSAyMSAyOSA2OXoiIGZpbGw9IiNhODY3MmYiLz48cGF0aCBkPSJNMTYgMTEyYzItMjYgMTgtMzYgNDAtMzZzMzggMTAgNDAgMzZ6IiBmaWxsPSIjZTlkM2FjIi8+PHBhdGggZD0iTTQ3IDYyaDE4djE3cS05IDktMTggMHoiIGZpbGw9IiNmMmM0YTUiLz48ZWxsaXBzZSBjeD0iNTYiIGN5PSI1MCIgcng9IjIxIiByeT0iMjUiIGZpbGw9IiNmMmM0YTUiLz48cGF0aCBkPSJNMzQgNTJDMzIgMzAgNDMgMjMgNTcgMjNzMjQgMTAgMjEgMzFDNzQgNDAgNjYgMzYgNjIgMzEgNTYgNDIgNDUgNDcgMzQgNTJ6IiBmaWxsPSIjYTg2NzJmIi8+PGcgZmlsbD0iIzNhMmEyYSI+PGNpcmNsZSBjeD0iNDgiIGN5PSI1MiIgcj0iMi42Ii8+PGNpcmNsZSBjeD0iNjQiIGN5PSI1MiIgcj0iMi42Ii8+PC9nPjxwYXRoIGQ9Ik00OCA2M3E4IDcgMTYgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOGEzZjNhIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9nPjxjaXJjbGUgY3g9IjU2IiBjeT0iNTYiIHI9IjUzIiBmaWxsPSJub25lIiBzdHJva2U9IiM5NzhiOTYiIHN0cm9rZS13aWR0aD0iNSIvPjwvc3ZnPgo=" width="112" height="112" loading="lazy" alt="">
+          <blockquote class="review__quote"><p>“I love how easy it is to find something new for dinner. The steps are clear, and my family always asks for seconds!”</p></blockquote>
+          <figcaption class="review__author">- Sarah Mitchell, Austin, TX -</figcaption>
+        </figure>
+        <figure class="review__slide review__slide_n_3">
+          <img class="review__avatar" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMTIiIGhlaWdodD0iMTEyIiB2aWV3Qm94PSIwIDAgMTEyIDExMiI+PGNsaXBQYXRoIGlkPSJjIj48Y2lyY2xlIGN4PSI1NiIgY3k9IjU2IiByPSI1MyIvPjwvY2xpcFBhdGg+PGcgY2xpcC1wYXRoPSJ1cmwoI2MpIj48cmVjdCB3aWR0aD0iMTEyIiBoZWlnaHQ9IjExMiIgZmlsbD0iI2RjZGNkOCIvPjxwYXRoIGQ9Ik0yOSA5MkMyOCA0MiAzMiAyMSA1NiAyMXMyOCAyMSAyNyA3MXoiIGZpbGw9IiMyYTFkMWIiLz48cGF0aCBkPSJNMTYgMTEyYzItMjYgMTgtMzYgNDAtMzZzMzggMTAgNDAgMzZ6IiBmaWxsPSIjYTk0ODJiIi8+PHBhdGggZD0iTTQ3IDYyaDE4djE3cS05IDktMTggMHoiIGZpbGw9IiNlYWI4OTEiLz48ZWxsaXBzZSBjeD0iNTYiIGN5PSI1MCIgcng9IjIxIiByeT0iMjUiIGZpbGw9IiNlYWI4OTEiLz48cGF0aCBkPSJNMzQgNTBDMzMgMzAgNDMgMjIgNTcgMjJzMjMgMTAgMjEgMzBDNzAgNDYgNjIgMzggNTkgMzAgNTIgNDEgNDMgNDYgMzQgNTB6IiBmaWxsPSIjMmExZDFiIi8+PGcgZmlsbD0iIzNhMmEyYSI+PGNpcmNsZSBjeD0iNDgiIGN5PSI1MiIgcj0iMi42Ii8+PGNpcmNsZSBjeD0iNjQiIGN5PSI1MiIgcj0iMi42Ii8+PC9nPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzJiMmIyYiIgc3Ryb2tlLXdpZHRoPSIxLjgiPjxjaXJjbGUgY3g9IjQ4IiBjeT0iNTIiIHI9IjciLz48Y2lyY2xlIGN4PSI2NCIgY3k9IjUyIiByPSI3Ii8+PHBhdGggZD0iTTU1IDUxaDIiLz48L2c+PHBhdGggZD0iTTQ4IDYzcTggNyAxNiAwIiBmaWxsPSJub25lIiBzdHJva2U9IiM4YTNmM2EiIHN0cm9rZS13aWR0aD0iMi41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L2c+PGNpcmNsZSBjeD0iNTYiIGN5PSI1NiIgcj0iNTMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk3OGI5NiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PC9zdmc+Cg==" width="112" height="112" loading="lazy" alt="">
+          <blockquote class="review__quote"><p>“I shared my grandmother’s pasta sauce and got rewarded for it. Now I cook with Fudi every single weekend.”</p></blockquote>
+          <figcaption class="review__author">- Emily Carter, Portland, OR -</figcaption>
+        </figure>
+      </div>
+      <div class="review__dots">
+        <label class="review__dot review__dot_n_1" for="review-1"></label>
+        <label class="review__dot review__dot_n_2" for="review-2"></label>
+        <label class="review__dot review__dot_n_3" for="review-3"></label>
+      </div>
+    </section>
+
+    <section class="cuisines" id="cuisines">
+      <h2 class="section-title cuisines__title">Browse by cuisines</h2>
+      <ul class="cuisines__list">
+        <li class="cuisine">
+          <img class="cuisine__image" src="img/italian.webp" width="320" height="225" loading="lazy" alt="Spaghetti bolognese">
+          <div class="cuisine__caption">
+            <h3 class="cuisine__name">Italian</h3>
+            <p class="cuisine__count">327 Recipes</p>
+          </div>
+        </li>
+        <li class="cuisine">
+          <img class="cuisine__image" src="img/indian.webp" width="320" height="225" loading="lazy" alt="Chicken curry">
+          <div class="cuisine__caption">
+            <h3 class="cuisine__name">Indian</h3>
+            <p class="cuisine__count">856 Recipes</p>
+          </div>
+        </li>
+        <li class="cuisine">
+          <img class="cuisine__image" src="img/french.webp" width="320" height="225" loading="lazy" alt="Vegetable quiche">
+          <div class="cuisine__caption">
+            <h3 class="cuisine__name">French</h3>
+            <p class="cuisine__count">27 Recipes</p>
+          </div>
+        </li>
+        <li class="cuisine">
+          <img class="cuisine__image" src="img/steakhouse.webp" width="320" height="225" loading="lazy" alt="Grilled steak">
+          <div class="cuisine__caption">
+            <h3 class="cuisine__name">Steakhouse</h3>
+            <p class="cuisine__count">174 Recipes</p>
+          </div>
+        </li>
+        <li class="cuisine">
+          <img class="cuisine__image" src="img/seafood.webp" width="320" height="225" loading="lazy" alt="Seafood paella">
+          <div class="cuisine__caption">
+            <h3 class="cuisine__name">Seafood</h3>
+            <p class="cuisine__count">731 Recipes</p>
+          </div>
+        </li>
+        <li class="cuisine">
+          <img class="cuisine__image" src="img/sushi.webp" width="320" height="225" loading="lazy" alt="Sushi platter">
+          <div class="cuisine__caption">
+            <h3 class="cuisine__name">Sushi</h3>
+            <p class="cuisine__count">237 Recipes</p>
+          </div>
+        </li>
+        <li class="cuisine">
+          <img class="cuisine__image" src="img/mexican.webp" width="320" height="225" loading="lazy" alt="Loaded nachos">
+          <div class="cuisine__caption">
+            <h3 class="cuisine__name">Mexican</h3>
+            <p class="cuisine__count">529 Recipes</p>
+          </div>
+        </li>
+        <li class="cuisine">
+          <img class="cuisine__image" src="img/chinese.webp" width="320" height="225" loading="lazy" alt="Stir-fried noodles">
+          <div class="cuisine__caption">
+            <h3 class="cuisine__name">Chinese</h3>
+            <p class="cuisine__count">145 Recipes</p>
+          </div>
+        </li>
+        <li class="cuisine">
+          <img class="cuisine__image" src="img/pizza.webp" width="320" height="225" loading="lazy" alt="Pizza with olives">
+          <div class="cuisine__caption">
+            <h3 class="cuisine__name">Pizza</h3>
+            <p class="cuisine__count">327 Recipes</p>
+          </div>
+        </li>
+        <li class="cuisine">
+          <img class="cuisine__image" src="img/american.webp" width="320" height="225" loading="lazy" alt="Burger with fries">
+          <div class="cuisine__caption">
+            <h3 class="cuisine__name">American</h3>
+            <p class="cuisine__count">1,437 Recipes</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="stats">
+      <h2 class="visually-hidden">Fudi in numbers</h2>
+      <ul class="container stats__list">
+        <li class="stats__item">
+          <strong class="stats__value">23,567</strong>
+          <span class="stats__label">Recipes Available</span>
+        </li>
+        <li class="stats__item">
+          <strong class="stats__value">431,729</strong>
+          <span class="stats__label">Active Users</span>
+        </li>
+        <li class="stats__item">
+          <strong class="stats__value">892,173</strong>
+          <span class="stats__label">Positive Reviews</span>
+        </li>
+        <li class="stats__item">
+          <strong class="stats__value">56,581</strong>
+          <span class="stats__label">Photos &amp; Videos</span>
+        </li>
+        <li class="stats__item">
+          <strong class="stats__value">3,182</strong>
+          <span class="stats__label">Spices and Herbs</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">©2014 Fudi. All Rights Reserved. Demo project: reviews are fictional.</p>
+      <p class="footer__credit">Design by: <a class="footer__link" href="https://www.bekades.com" rel="nofollow noopener">www.bekades.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>
